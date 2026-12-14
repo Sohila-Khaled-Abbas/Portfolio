@@ -1,96 +1,44 @@
-# Sohila Khaled Abbas - Portfolio
+<div align="center">
 
-Welcome to the official repository for **Sohila Khaled Abbas' Portfolio Website**. This website showcases my work as a **Data Analyst**, including my skills, projects, and the value I bring to organizations through **data visualization**, **analytics**, and **automated reporting**.
+# Legacy Portfolio Website
 
-## About
+**An earlier static HTML portfolio implementation, preserved as a reference to a previous version of the site.**
 
-This repository contains the code and assets for my personal portfolio website. It serves as a professional hub where visitors can explore my **data analysis** projects, **skills**, and get in touch with me. The site is built using **HTML**, **CSS**, and **JavaScript**, offering a clean and interactive user experience.
+![HTML](https://img.shields.io/badge/HTML-Static%20Site-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-Layout%20and%20Styling-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-Interactions-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111)
 
----
+[Current portfolio source](https://github.com/Sohila-Khaled-Abbas/sohila-k-abbas-website) · [Current portfolio website](https://sohila-khaled-abbas.vercel.app)
 
-## Table of Contents
-
-- [About Me](#about-me)
-- [Skills](#skills)
-- [Projects](#projects)
-- [Contact](#contact)
-- [Technologies Used](#technologies-used)
-- [Installation](#installation)
-
-## About Me
-
-I am a **Data Analyst** with expertise in **data visualization**, **statistical analysis**, and **programming**. With a strong background in working with tools like **Power BI**, **Tableau**, and **Python**, I strive to turn data into actionable insights and solve real-world business challenges.
-
-In this portfolio, you'll find projects that highlight my proficiency in working with data, performing analysis, and building interactive dashboards.
-
-## Skills
-
-- **Data Visualization**: Power BI, Tableau
-- **Programming**: Python, R
-- **Databases**: PostgreSQL, MySQL, SQL Server, Oracle
-- **Data Management**: ETL, Data Cleaning, Data Transformation, Data Modeling
-- **Analysis & Reporting**: Statistical Analysis, Exploratory Data Analysis (EDA), DAX
-- **Soft Skills**: Stakeholder Communication, Problem Solving, Team Collaboration
-  
-
-## Projects
-
-Here are some of the key projects I have worked on:
-
-- [**Social Media Advertising Dashboard**](https://github.com/Sohila-Khaled-Abbas/Social-Media-Advertising-Dashboard): A Power BI and Python-based dashboard analyzing advertising ROI.
-- [**Startup Expansion Analysis Dashboard**](https://github.com/Sohila-Khaled-Abbas/Startup-Expansion-Analysis-Dashboard): Interactive dashboard evaluating startup expansion performance.
-- [**Python EDA Case Study**](https://github.com/Sohila-Khaled-Abbas/Python_EDA_Case_Study): Case study using Python for exploratory data analysis of employee salary data.
-- [**HR Analytics Dashboard**](https://github.com/Sohila-Khaled-Abbas/HR-Analytics-Dashboard): A dynamic HR dashboard created with Power BI and DAX for employee attendance analysis.
-- [**IMDB Top 250 Movies Dashboard**](https://github.com/Sohila-Khaled-Abbas/IMDB-Top250-Movies-Dashboard): Visualized trends and distributions of IMDB top 250 movies using Power BI.
-
-Check out more projects in the [Projects Section](https://sohila-khaled-abbas.github.io/Portfolio/index.html#projects).
+</div>
 
 ---
 
-## Live Website
+## About this repository
 
-You can view the live portfolio website at [Sohila Khaled Abbas Portfolio](https://sohila-khaled-abbas.github.io/Portfolio).
+This repository contains an earlier static website built with HTML, CSS, JavaScript, and local assets. It is retained as a historical implementation and a reference for the previous site layout.
 
-## Technologies Used
+It is **not the current portfolio source**. The maintained portfolio and current project collection are in the [sohila-k-abbas-website repository](https://github.com/Sohila-Khaled-Abbas/sohila-k-abbas-website).
 
-- **HTML5**: For building the structure of the website.
-- **CSS3**: For styling the portfolio and creating responsive layouts.
-- **JavaScript**: For interactivity and behavior.
-- **Font Awesome**: For adding icons such as LinkedIn, GitHub, etc.
-- **Power BI**: For building interactive data visualizations and dashboards.
-- **Python**: For data analysis and automation in projects.
-- **GitHub Pages**: For hosting the portfolio online.
+## Repository contents
 
-## Getting Started
+| Path | Description |
+| --- | --- |
+| index.html | Main landing page |
+| generic.html | Additional content-page template |
+| elements.html | UI element reference page |
+| assets/ | Stylesheets, scripts, and related site assets |
+| images/ | Images used by the legacy site |
+| LICENSE.md | License information |
 
-To get started with this repository:
+## Preview locally
 
-1. Clone this repository to your local machine:
+Clone the repository and open index.html in a browser. Because this is a static site, there is no package installation or build process documented for this version.
 
-    ```bash
-    git clone https://github.com/Sohila-Khaled-Abbas/portfolio.git
-    ```
+## Maintenance note
 
-2. Open the `index.html` file in your browser to view the site locally.
+This codebase is kept for historical reference. New portfolio content, project case studies, and professional contact information should be maintained in the current website repository linked above.
 
-    ```bash
-    open index.html
-    ```
-
-3. Customize or contribute as needed. Feel free to fork the repository or submit a pull request!
-
----
-
-## Contact
-
-Feel free to reach out if you have any questions or want to collaborate on a project!
-
-- [**Email**](mailto:sohilakhaled811@gmail.com)
-- [**LinkedIn**](www.linkedin.com/in/sohilakabbas)
-- [**GitHub**](https://github.com/Sohila-Khaled-Abbas)
-
----
 ## License
 
-This repository is licensed under the **MIT License**. See the [LICENSE](LICENSE.md) file for more information.
-
+See LICENSE.md for the applicable terms.
